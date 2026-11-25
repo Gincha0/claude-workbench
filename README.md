@@ -47,7 +47,7 @@ Always-on rules live in claude.ai memory (Chat, Cowork) and in a rules file impo
 ## Update a pinned plugin
 
 1. Read what changed since the pinned commit: hooks and scripts first.
-2. Change the `sha` in `.claude-plugin/marketplace.json` and the row in `THIRD_PARTY.md`.
+2. Change the commit in `.claude-plugin/marketplace.json` (the `sha` for humanizer; the commit at the end of the zip URL for ponytail and superpowers) and the row in `THIRD_PARTY.md`.
 3. Commit and push, then refresh the marketplace: Cowork → Check for updates; Claude Code → `/plugin` → Marketplaces.
 
 ## Licence

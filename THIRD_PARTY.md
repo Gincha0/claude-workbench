@@ -13,6 +13,8 @@ Copied parts sit in the plugin folders with their licence files. Referenced plug
 
 ## Referenced (pinned in marketplace.json)
 
+humanizer uses a `github` source (it installs in Cowork). ponytail and superpowers use an `archive` source: a zip of the pinned commit over HTTPS from codeload.github.com. Claude Code clones `github` sources over SSH, which fails on a PC without a GitHub SSH setup (seen on the work Windows PC, 25 Nov 2026).
+
 | Plugin | Upstream | Commit (date) | Licence | Runs code |
 |---|---|---|---|---|
 | humanizer 4.0.0 | [blader/humanizer](https://github.com/blader/humanizer) | `a32f24407364c74c812b43c15926d638bee1e072` (19 Nov 2026) | MIT | No (one SKILL.md) |

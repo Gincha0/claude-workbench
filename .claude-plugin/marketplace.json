@@ -2,7 +2,9 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "workbench-tools",
   "description": "Gints's daily Claude workbench: own skills plus third-party plugins pinned to reviewed commits.",
-  "owner": { "name": "Gints" },
+  "owner": {
+    "name": "Gints"
+  },
   "plugins": [
     {
       "name": "workbench",
@@ -16,17 +18,27 @@
     },
     {
       "name": "humanizer",
-      "source": { "source": "github", "repo": "blader/humanizer", "sha": "a32f24407364c74c812b43c15926d638bee1e072" },
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer",
+        "sha": "a32f24407364c74c812b43c15926d638bee1e072"
+      },
       "description": "blader/humanizer 4.0.0 (MIT), pinned to the 19 Nov 2026 commit: rewrites AI-sounding text."
     },
     {
       "name": "ponytail",
-      "source": { "source": "github", "repo": "DietrichGebert/ponytail", "sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10" },
+      "source": {
+        "source": "archive",
+        "url": "https://codeload.github.com/DietrichGebert/ponytail/zip/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+      },
       "description": "DietrichGebert/ponytail 5.3.3 (MIT), pinned to the 22 Nov 2026 commit: the smallest complete change. Claude Code only."
     },
     {
       "name": "superpowers",
-      "source": { "source": "github", "repo": "obra/superpowers", "sha": "22f0b463e7a5e579904dd6211a520321035526f7" },
+      "source": {
+        "source": "archive",
+        "url": "https://codeload.github.com/obra/superpowers/zip/22f0b463e7a5e579904dd6211a520321035526f7"
+      },
       "description": "obra/superpowers 7.0.2 (MIT), pinned to the 3 Nov 2026 commit: brainstorm, plan, test first, review. Claude Code only."
     }
   ]
