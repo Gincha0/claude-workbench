@@ -1,0 +1,6 @@
+{
+  "name": "workbench-dev",
+  "version": "0.1.0",
+  "description": "Gints's coding skills for Claude Code: rederive, archify, web-dev-review, plus the Playwright MCP server.",
+  "author": { "name": "Gints" }
+}

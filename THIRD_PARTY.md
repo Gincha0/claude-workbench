@@ -1,0 +1,26 @@
+# Third-party parts
+
+Copied parts sit in the plugin folders with their licence files. Referenced plugins are fetched from upstream at the pinned commit and are not stored here.
+
+## Copied (vendored)
+
+| Skill | Upstream | Commit (date) | Licence | Changes |
+|---|---|---|---|---|
+| handoff | [mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/handoff` | `6f7f7831a625f040a8e06a0e7954826b87ce775a` (25 Nov 2026) | MIT | Description narrowed to explicit requests; model invocation allowed; saves to `ClaudeAdvisor/handoffs/`; `agents/openai.yaml` not copied. See `NOTICE`. |
+| socratic-tutor | [janestreet/agent_skills](https://github.com/janestreet/agent_skills) `socratic-tutor` | `469868f4489cbdbe178c775a0af05bb6bef63689` (17 Nov 2026) | MIT | None |
+| rederive | [EricJujianZou/rederive](https://github.com/EricJujianZou/rederive) `skills/rederive` | `f8f4629de73a04ba23f40fe4659b629364fa47e9` (19 Nov 2026) | MIT | End card and "Post on X" link removed; no-labels rule kept under Rules. See `NOTICE`. |
+| archify | [tt-a1i/archify](https://github.com/tt-a1i/archify) `archify/` | `62f3a995eb26ee23f784bdea4a7992340078e9be` (24 Nov 2026) | Apache-2.0, with historical MIT grants | None. `LICENSE`, `LICENSE-MIT`, `NOTICE` and `THIRD_PARTY_NOTICES.md` kept. Explainer mode set to on-demand through the rules line in `RULES.md`. |
+
+## Referenced (pinned in marketplace.json)
+
+| Plugin | Upstream | Commit (date) | Licence | Runs code |
+|---|---|---|---|---|
+| humanizer 4.0.0 | [blader/humanizer](https://github.com/blader/humanizer) | `a32f24407364c74c812b43c15926d638bee1e072` (19 Nov 2026) | MIT | No (one SKILL.md) |
+| ponytail 5.3.3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10` (22 Nov 2026) | MIT | Node hooks at session start, subagent start and every prompt; cost band mod; task ledger in `~/.config/ponytail/band/` |
+| superpowers 7.0.2 | [obra/superpowers](https://github.com/obra/superpowers) | `22f0b463e7a5e579904dd6211a520321035526f7` (3 Nov 2026) | MIT | Session-start hook |
+
+## Launched, not copied
+
+| Component | Source | Version | Notes |
+|---|---|---|---|
+| Playwright MCP server | npm `@playwright/mcp` (Microsoft) | 0.0.86, pinned in `plugins/workbench-dev/.mcp.json` | Started with `npx`; needs Node and Playwright's browser downloads on each PC |
