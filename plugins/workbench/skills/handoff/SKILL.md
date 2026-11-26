@@ -1,6 +1,6 @@
 ---
 name: handoff
-description: Compact the current conversation into a handoff document for another session or agent to pick up. Use only when the user asks for a handoff, a handoff file, or to continue this work in another session or in Claude Code.
+description: Compact the current conversation into a handoff document for another session or agent to pick up, including coding handoffs for Claude Code. Use only when the user asks for a handoff, a handoff file, or to continue this work in another session or in Claude Code.
 argument-hint: "What will the next session be used for?"
 ---
 
@@ -13,3 +13,70 @@ Do not duplicate content already captured in other artifacts (specs, plans, ADRs
 Redact any sensitive information, such as API keys, passwords, or personally identifiable information.
 
 If the user passed arguments, treat them as a description of what the next session will focus on and tailor the doc accordingly.
+
+If the next step is code in Claude Code, use coding mode below. Otherwise write the document free-form.
+
+## Coding mode
+
+Do these steps in order.
+
+1. **Scope first.** Never guess scope. Ask Gints about open points before you write. A point that stays open goes under "Open scope questions" in the template. Claude Code stops on any item there.
+2. **Read the code.** If the repo folder is connected, read it (read only). Mark each file path "verified in code" or "not verified". If the repo is not connected, mark every path "not verified" and name only paths that appear in the conversation.
+3. **Fill the template.** Copy it, fill every slot, and delete none.
+4. **Builder check.** Re-read the document as a builder who has not seen the conversation. Sort each question into one of three groups. Answered: put the answer in the document. Minor: settle it and mark it "my call". Gints's: ask him all of them in one message.
+5. **Approval.** Show Gints a short summary and the list of "my call" items. After his OK, set the status line to "Approved by Gints, <YYYY-MM-DD>". Without his OK, the status stays "Draft".
+6. **Deliver.** Save the file to the path above. Give Gints this one-line prompt: "Implement the handoff at <path>."
+
+### Template
+
+```markdown
+# <Title>
+
+## Status
+Draft
+
+## Target
+- Repo:
+- Base branch:
+- Suggested tier: (trivial or non-trivial)
+
+## Intent and why
+
+## Goals, non-goals, anti-goals
+- Goals:
+- Non-goals:
+- Anti-goals:
+
+## Approaches considered
+- Considered:
+- Pick, and why:
+
+## Decided how
+
+## Left to the builder
+
+## Global constraints
+(exact values)
+
+## Files
+| Path | Create or modify | Verified in code or not verified |
+|------|------------------|----------------------------------|
+
+## Acceptance criteria
+(the behaviour each test must pin)
+
+## Review focus
+| Input or condition | Expected behaviour |
+|--------------------|--------------------|
+
+## Open scope questions
+None.  (or the list. Claude Code stops on any item here and asks Gints.)
+
+## Checked and not checked
+- Checked:
+- Not checked:
+
+## Sources
+
+## Suggested skills
+```
