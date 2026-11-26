@@ -6,7 +6,7 @@ Gints's daily working setup for Claude: one plugin marketplace, `workbench-tools
 
 | Plugin | Runs in | Contents |
 |---|---|---|
-| `workbench` | Chat, Cowork, Claude Code | tool-scout (the work pipeline), handoff, socratic-tutor |
+| `workbench` | Chat, Cowork, Claude Code | tool-scout (the work pipeline), handoff (with a coding mode for Claude Code), socratic-tutor |
 | `workbench-dev` | Claude Code only | rederive, archify, web-dev-review, Playwright MCP server |
 | `humanizer` (pinned) | Chat, Cowork, Claude Code | blader/humanizer |
 | `ponytail` (pinned) | Claude Code only | DietrichGebert/ponytail |

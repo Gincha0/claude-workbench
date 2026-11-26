@@ -6,7 +6,7 @@ Copied parts sit in the plugin folders with their licence files. Referenced plug
 
 | Skill | Upstream | Commit (date) | Licence | Changes |
 |---|---|---|---|---|
-| handoff | [mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/handoff` | `6f7f7831a625f040a8e06a0e7954826b87ce775a` (25 Nov 2026) | MIT | Description narrowed to explicit requests; model invocation allowed; saves to `ClaudeAdvisor/handoffs/`; `agents/openai.yaml` not copied. See `NOTICE`. |
+| handoff | [mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/handoff` | `6f7f7831a625f040a8e06a0e7954826b87ce775a` (25 Nov 2026) | MIT | Description narrowed to explicit requests; model invocation allowed; saves to `ClaudeAdvisor/handoffs/`; `agents/openai.yaml` not copied; coding mode added. See `NOTICE`. |
 | socratic-tutor | [janestreet/agent_skills](https://github.com/janestreet/agent_skills) `socratic-tutor` | `469868f4489cbdbe178c775a0af05bb6bef63689` (17 Nov 2026) | MIT | None |
 | rederive | [EricJujianZou/rederive](https://github.com/EricJujianZou/rederive) `skills/rederive` | `f8f4629de73a04ba23f40fe4659b629364fa47e9` (19 Nov 2026) | MIT | End card and "Post on X" link removed; no-labels rule kept under Rules. See `NOTICE`. |
 | archify | [tt-a1i/archify](https://github.com/tt-a1i/archify) `archify/` | `62f3a995eb26ee23f784bdea4a7992340078e9be` (24 Nov 2026) | Apache-2.0, with historical MIT grants | None. `LICENSE`, `LICENSE-MIT`, `NOTICE` and `THIRD_PARTY_NOTICES.md` kept. Explainer mode set to on-demand through the rules line in `RULES.md`. |
