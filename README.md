@@ -7,7 +7,7 @@ Gints's daily working setup for Claude: one plugin marketplace, `workbench-tools
 | Plugin | Runs in | Contents |
 |---|---|---|
 | `workbench` | Chat, Cowork, Claude Code | tool-scout (the work pipeline), handoff (with a coding mode for Claude Code), socratic-tutor |
-| `workbench-dev` | Claude Code only | rederive, archify, web-dev-review, Playwright MCP server |
+| `workbench-dev` | Claude Code only | rederive, archify, web-dev-review, Playwright MCP server, Chrome DevTools MCP server |
 | `humanizer` (pinned) | Chat, Cowork, Claude Code | blader/humanizer |
 | `ponytail` (pinned) | Claude Code only | DietrichGebert/ponytail |
 | `superpowers` (pinned) | Claude Code only | obra/superpowers |
@@ -19,6 +19,15 @@ Gints's daily working setup for Claude: one plugin marketplace, `workbench-tools
 Every skill starts on its own when a task matches its description. `/<plugin>:<skill>` (for example `/workbench:handoff`) is the manual override.
 
 Origins, pinned commits, licences and changes for third-party parts: [THIRD_PARTY.md](THIRD_PARTY.md).
+
+### How the pipeline uses them
+
+- Edit a file: typescript-lsp and pyright-lsp show type errors. security-guidance shows security warnings.
+- Commit or push: security-guidance reviews the change.
+- Change the UI: a Lighthouse CLI audit runs. A rule in the always-on rules file starts it, not a plugin.
+- Browser fault: Chrome DevTools MCP investigates, on demand only.
+- Drive flows and forms: Playwright MCP.
+- Work on the toolkit itself (plugins, hooks, MCP servers): plugin-dev.
 
 ## Install
 
@@ -55,6 +64,8 @@ Origins, pinned commits, licences and changes for third-party parts: [THIRD_PART
 - `npm install -g typescript-language-server typescript` (typescript-lsp).
 - `npm install -g pyright` (pyright-lsp; Python PC only).
 - Python 3.8 or newer on PATH (security-guidance).
+- Google Chrome stable (Lighthouse CLI, Chrome DevTools MCP).
+- Node 22.19 or newer (Lighthouse CLI).
 - This `env` block in the `settings.json` of every Claude Code config folder on the PC, also the separate config folder of the work login:
 
 ```json

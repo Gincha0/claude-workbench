@@ -30,3 +30,5 @@ humanizer uses a `github` source (it installs in Cowork). ponytail and superpowe
 | Component | Source | Version | Notes |
 |---|---|---|---|
 | Playwright MCP server | npm `@playwright/mcp` (Microsoft) | 0.0.86, pinned in `plugins/workbench-dev/.mcp.json` | Started with `npx`; needs Node and Playwright's browser downloads on each PC |
+| Chrome DevTools MCP server | npm `chrome-devtools-mcp` (Google, Apache-2.0) | 1.15.0, pinned in `plugins/workbench-dev/.mcp.json` | Started with `npx` with flags `--no-usage-statistics --no-performance-crux`; all default tool categories, memory included; needs Node 20.19 or newer and Google Chrome stable; keeps its own browser profile in `~/.cache/chrome-devtools-mcp/` |
+| Lighthouse CLI | npm `lighthouse` (Google, Apache-2.0) | 13.7.0 | Run with `npx` by the browser-check rule in the always-on rules file; not part of a plugin; needs Node 22.19 or newer and Google Chrome |

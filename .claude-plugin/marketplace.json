@@ -14,7 +14,7 @@
     {
       "name": "workbench-dev",
       "source": "./plugins/workbench-dev",
-      "description": "Coding skills for Claude Code only: rederive, archify, web-dev-review, Playwright MCP. Installs typescript-lsp, security-guidance and plugin-dev."
+      "description": "Coding skills for Claude Code only: rederive, archify, web-dev-review, Playwright MCP, Chrome DevTools MCP. Installs typescript-lsp, security-guidance and plugin-dev."
     },
     {
       "name": "humanizer",
