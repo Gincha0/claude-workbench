@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "workbench-tools",
-  "description": "Gints's daily Claude workbench: own skills plus third-party plugins pinned to reviewed commits.",
+  "description": "A daily Claude workbench: own skills plus third-party plugins pinned to reviewed commits.",
   "owner": {
     "name": "Gints"
   },

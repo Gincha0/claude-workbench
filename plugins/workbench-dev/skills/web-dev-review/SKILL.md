@@ -1,6 +1,6 @@
 ---
 name: web-dev-review
-description: Review web code in Gints's stack (Next.js App Router, TypeScript, Tailwind CSS, Sanity CMS) for correctness, security, architecture, performance and readability, and call out red flags. Use when reviewing a PR, a diff, a component, a page, a GROQ query or a schema in that stack.
+description: Review web code in a Next.js App Router, TypeScript, Tailwind CSS and Sanity CMS stack for correctness, security, architecture, performance and readability, and call out red flags. Use when reviewing a PR, a diff, a component, a page, a GROQ query or a schema in that stack.
 ---
 
 # Skill: Web Dev Review
