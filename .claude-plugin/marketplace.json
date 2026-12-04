@@ -69,7 +69,7 @@
         "path": "plugins/security-guidance",
         "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
       },
-      "description": "Anthropic's security-guidance 2.0.21 (Apache-2.0), pinned to the 2 Dec 2026 commit: pattern warnings on edits and an agentic security review on each commit. Needs Python. Claude Code only."
+      "description": "Anthropic's security-guidance 2.0.21 (Apache-2.0), pinned to the 2 Dec 2026 commit: pattern warnings on edits and an agentic security review on each commit and push. Needs Python 3.10+. Claude Code only."
     },
     {
       "name": "plugin-dev",
