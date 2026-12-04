@@ -22,7 +22,7 @@ Do these steps in order.
 
 1. **Scope first.** Never guess scope. Ask Gints about open points before you write. A point that stays open goes under "Open scope questions" in the template. Claude Code stops on any item there.
 2. **Read the code.** If the repo folder is connected, read it (read only). Mark each file path "verified in code" or "not verified". If the repo is not connected, mark every path "not verified" and name only paths that appear in the conversation.
-3. **Fill the template.** Copy it, fill every slot, and delete none.
+3. **Fill the template.** Copy it, fill every slot, and delete none. Keep the Commits line in "Global constraints" as written. Change it only when Gints sets a different commit rule for this handoff in the conversation, and then quote his words. A rule from project notes or memory is not enough.
 4. **Builder check.** Re-read the document as a builder who has not seen the conversation. Sort each question into one of three groups. Answered: put the answer in the document. Minor: settle it and mark it "my call". Gints's: ask him all of them in one message.
 5. **Approval.** Show Gints a short summary and the list of "my call" items. After his OK, set the status line to "Approved by Gints, <YYYY-MM-DD>". Without his OK, the status stays "Draft".
 6. **Deliver.** Save the file to the path above. Give Gints this one-line prompt: "Implement the handoff at <path>."
@@ -57,6 +57,7 @@ Draft
 
 ## Global constraints
 (exact values)
+- Commits: as in `ClaudeAdvisor/RULES.md`. Commit on the work branch as often as the work needs; no push or merge before Gints's review.
 
 ## Files
 | Path | Create or modify | Verified in code or not verified |

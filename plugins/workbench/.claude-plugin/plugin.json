@@ -1,6 +1,6 @@
 {
   "name": "workbench",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Gints's core skills for Chat, Cowork and Claude Code: tool-scout (work pipeline), handoff, socratic-tutor.",
   "author": { "name": "Gints" }
 }
