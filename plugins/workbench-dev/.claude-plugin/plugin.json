@@ -1,6 +1,7 @@
 {
   "name": "workbench-dev",
-  "version": "0.1.0",
-  "description": "Gints's coding skills for Claude Code: rederive, archify, web-dev-review, plus the Playwright MCP server.",
-  "author": { "name": "Gints" }
+  "version": "0.2.0",
+  "description": "Gints's coding skills for Claude Code: rederive, archify, web-dev-review, plus the Playwright MCP server. Installs typescript-lsp, security-guidance and plugin-dev.",
+  "author": { "name": "Gints" },
+  "dependencies": ["typescript-lsp", "security-guidance", "plugin-dev"]
 }

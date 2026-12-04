@@ -14,7 +14,7 @@
     {
       "name": "workbench-dev",
       "source": "./plugins/workbench-dev",
-      "description": "Coding skills for Claude Code only: rederive, archify, web-dev-review, Playwright MCP."
+      "description": "Coding skills for Claude Code only: rederive, archify, web-dev-review, Playwright MCP. Installs typescript-lsp, security-guidance and plugin-dev."
     },
     {
       "name": "humanizer",
@@ -40,6 +40,46 @@
         "url": "https://codeload.github.com/obra/superpowers/zip/22f0b463e7a5e579904dd6211a520321035526f7"
       },
       "description": "obra/superpowers 7.0.2 (MIT), pinned to the 3 Nov 2026 commit: brainstorm, plan, test first, review. Claude Code only."
+    },
+    {
+      "name": "typescript-lsp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/typescript-lsp",
+        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+      },
+      "description": "Anthropic's typescript-lsp (Apache-2.0), pinned to the 2 Dec 2026 commit: TypeScript and JavaScript type errors after each edit. Needs typescript-language-server on PATH. Claude Code only."
+    },
+    {
+      "name": "pyright-lsp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/pyright-lsp",
+        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+      },
+      "description": "Anthropic's pyright-lsp (Apache-2.0), pinned to the 2 Dec 2026 commit: Python type errors after each edit. Needs pyright on PATH. Claude Code only; install where Python code is written."
+    },
+    {
+      "name": "security-guidance",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/security-guidance",
+        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+      },
+      "description": "Anthropic's security-guidance 2.0.21 (Apache-2.0), pinned to the 2 Dec 2026 commit: pattern warnings on edits and an agentic security review on each commit. Needs Python. Claude Code only."
+    },
+    {
+      "name": "plugin-dev",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/plugin-dev",
+        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+      },
+      "description": "Anthropic's plugin-dev 0.1.2 (Apache-2.0), pinned to the 2 Dec 2026 commit: skills and validator agents for building plugins, hooks, skills and MCP servers. Claude Code only."
     }
   ]
 }

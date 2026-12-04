@@ -13,13 +13,17 @@ Copied parts sit in the plugin folders with their licence files. Referenced plug
 
 ## Referenced (pinned in marketplace.json)
 
-humanizer uses a `github` source (it installs in Cowork). ponytail and superpowers use an `archive` source: a zip of the pinned commit over HTTPS from codeload.github.com. Claude Code clones `github` sources over SSH, which fails on a PC without a GitHub SSH setup (seen on the work Windows PC, 25 Nov 2026).
+humanizer uses a `github` source (it installs in Cowork). ponytail and superpowers use an `archive` source: a zip of the pinned commit over HTTPS from codeload.github.com. Claude Code clones `github` sources over SSH, which fails on a PC without a GitHub SSH setup (seen on the work Windows PC, 25 Nov 2026). The four Anthropic plugins use a `git-subdir` source over HTTPS: one folder of anthropics/claude-plugins-official, pinned by `sha`.
 
 | Plugin | Upstream | Commit (date) | Licence | Runs code |
 |---|---|---|---|---|
 | humanizer 4.0.0 | [blader/humanizer](https://github.com/blader/humanizer) | `a32f24407364c74c812b43c15926d638bee1e072` (19 Nov 2026) | MIT | No (one SKILL.md) |
 | ponytail 5.3.3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10` (22 Nov 2026) | MIT | Node hooks at session start, subagent start and every prompt; cost band mod; task ledger in `~/.config/ponytail/band/` |
 | superpowers 7.0.2 | [obra/superpowers](https://github.com/obra/superpowers) | `22f0b463e7a5e579904dd6211a520321035526f7` (3 Nov 2026) | MIT | Session-start hook |
+| typescript-lsp 1.0.0 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) `plugins/typescript-lsp` | `e599fbcef8b361848e833ec5e3f5de10f450dac7` (2 Dec 2026) | Apache-2.0 | Starts `typescript-language-server --stdio` (installed separately) |
+| pyright-lsp 1.0.0 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) `plugins/pyright-lsp` | `e599fbcef8b361848e833ec5e3f5de10f450dac7` (2 Dec 2026) | Apache-2.0 | Starts `pyright-langserver --stdio` (installed separately) |
+| security-guidance 2.0.21 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) `plugins/security-guidance` | `e599fbcef8b361848e833ec5e3f5de10f450dac7` (2 Dec 2026) | Apache-2.0 | Python hooks on session start (creates a venv in `~/.claude/security/` and pip-installs the Claude Agent SDK), on every prompt, after edits, after Bash or PowerShell `git commit` and `git push`, and on Stop; LLM reviews on the Claude Code sign-in |
+| plugin-dev 0.1.2 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) `plugins/plugin-dev` | `e599fbcef8b361848e833ec5e3f5de10f450dac7` (2 Dec 2026) | Apache-2.0 | Skills and agents; shell scripts in its skills run only when a skill calls them |
 
 ## Launched, not copied
 
